@@ -1,0 +1,4 @@
+Model,Best Val Accuracy,Best Val Loss,Final Train Accuracy,Final Train Loss,Epochs,Image Size
+Baseline Cnn,0.7049,0.8828,0.7301,0.8004,26,"(224, 224)"
+Improved Cnn,0.4,1.7599,0.443,1.5993,28,"(224, 224)"
+Transfer Learning,0.5886,1.289,0.6949,0.914,25,"(224, 224)"

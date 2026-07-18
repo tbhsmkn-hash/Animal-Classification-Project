@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Classification - Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1f77b4;
+            text-align: center;
+            border-bottom: 3px solid #1f77b4;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #1f77b4;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .figure-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .figure-container img {
+            max-width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .highlight {
+            background-color: #e8f4f8;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #888;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐾 Animal Classification Project - Report</h1>
+        <p style="text-align: center;">Generated: 18 July 2026, 16:05</p>
+        
+        <h2>📋 Model Performance Summary</h2>
+        <table border="1" class="dataframe summary-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Model</th>
+      <th>Best Val Accuracy</th>
+      <th>Best Val Loss</th>
+      <th>Final Train Accuracy</th>
+      <th>Final Train Loss</th>
+      <th>Epochs</th>
+      <th>Image Size</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Baseline Cnn</td>
+      <td>0.7049</td>
+      <td>0.8828</td>
+      <td>0.7301</td>
+      <td>0.8004</td>
+      <td>26</td>
+      <td>(224, 224)</td>
+    </tr>
+    <tr>
+      <td>Improved Cnn</td>
+      <td>0.4000</td>
+      <td>1.7599</td>
+      <td>0.4430</td>
+      <td>1.5993</td>
+      <td>28</td>
+      <td>(224, 224)</td>
+    </tr>
+    <tr>
+      <td>Transfer Learning</td>
+      <td>0.5886</td>
+      <td>1.2890</td>
+      <td>0.6949</td>
+      <td>0.9140</td>
+      <td>25</td>
+      <td>(224, 224)</td>
+    </tr>
+  </tbody>
+</table>
+        
+        <div class="highlight">
+            <h3>🏆 Best Model: Baseline Cnn</h3>
+            <p>Best Validation Accuracy: 0.7049</p>
+        </div>
+        
+        <h2>📊 Training History Comparison</h2>
+        <div class="figure-container">
+            <img src="figures/combined_training_history.png" alt="Training History">
+        </div>
+        
+        <h2>📈 Individual Model Training</h2>
+        
+        <h3>Baseline Cnn</h3>
+        <div class="figure-container">
+            <img src="figures/training_history_baseline_cnn.png" alt="Baseline Cnn History">
+        </div>
+            
+        <h3>Improved Cnn</h3>
+        <div class="figure-container">
+            <img src="figures/training_history_improved_cnn.png" alt="Improved Cnn History">
+        </div>
+            
+        <h3>Transfer Learning</h3>
+        <div class="figure-container">
+            <img src="figures/training_history_transfer_learning.png" alt="Transfer Learning History">
+        </div>
+            
+        
+        <h2>📋 Class Labels</h2>
+        <table>
+            <tr><th>Original</th><th>Indonesian</th></tr>
+            <tr><td>cane</td><td>Anjing</td></tr><tr><td>cavallo</td><td>Kuda</td></tr><tr><td>elefante</td><td>Gajah</td></tr><tr><td>farfalla</td><td>Kupu-kupu</td></tr><tr><td>gallina</td><td>Ayam</td></tr><tr><td>gatto</td><td>Kucing</td></tr><tr><td>mucca</td><td>Sapi</td></tr><tr><td>pecora</td><td>Domba</td></tr><tr><td>ragno</td><td>Laba-laba</td></tr><tr><td>scoiattolo</td><td>Tupai</td></tr>
+        </table>
+        
+        <div class="footer">
+            <p>Animal Classification Project © 2026</p>
+        </div>
+    </div>
+</body>
+</html>
+        
