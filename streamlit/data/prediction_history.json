@@ -1,0 +1,25 @@
+[
+  {
+    "timestamp": "2026-07-18T14:45:28.851078",
+    "image_path": null,
+    "prediction": "Ayam",
+    "confidence": 0.9788074493408203,
+    "top3": [
+      {
+        "class": "gallina",
+        "class_id": "Ayam",
+        "confidence": 0.9788074493408203
+      },
+      {
+        "class": "cavallo",
+        "class_id": "Kuda",
+        "confidence": 0.011244665831327438
+      },
+      {
+        "class": "cane",
+        "class_id": "Anjing",
+        "confidence": 0.0072474004700779915
+      }
+    ]
+  }
+]
